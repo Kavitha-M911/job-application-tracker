@@ -1,0 +1,46 @@
+[
+    {
+        "application_id": "APP002",
+        "company": "microsoft",
+        "role": "agentic ai intern",
+        "application_date": "2026-07-16",
+        "stage": "Interview",
+        "location": "bangalore",
+        "job_type": "Internship",
+        "follow_up_date": "",
+        "notes": ""
+    },
+    {
+        "application_id": "APP003",
+        "company": "infosys",
+        "role": "full stack web development intern",
+        "application_date": "2026-03-18",
+        "stage": "Shortlisted",
+        "location": "mysore",
+        "job_type": "Internship",
+        "follow_up_date": "",
+        "notes": ""
+    },
+    {
+        "application_id": "APP004",
+        "company": "google",
+        "role": "software developer intern",
+        "application_date": "2025-06-14",
+        "stage": "Shortlisted",
+        "location": "bangalore",
+        "job_type": "Internship",
+        "follow_up_date": "",
+        "notes": ""
+    },
+    {
+        "application_id": "APP005",
+        "company": "microsoft",
+        "role": "agentic AI intern",
+        "application_date": "2025-04-19",
+        "stage": "Selected",
+        "location": "bangalore",
+        "job_type": "Internship",
+        "follow_up_date": "",
+        "notes": ""
+    }
+]

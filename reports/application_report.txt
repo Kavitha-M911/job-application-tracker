@@ -1,0 +1,56 @@
+========================================================================
+JOB APPLICATION TRACKER - APPLICATION REPORT
+========================================================================
+Generated: 2026-08-20
+
+Total Applications: 4
+Selection Rate: 25.00%
+Interview Rate: 25.00%
+
+Stage Summary:
+  Interview: 1
+  Selected: 1
+  Shortlisted: 2
+
+Application Details:
+------------------------------------------------------------------------
+ID: APP002
+Company: microsoft
+Role: agentic ai intern
+Application Date: 2026-07-16
+Stage: Interview
+Location: bangalore
+Job Type: Internship
+Follow-up Date: N/A
+Notes: N/A
+------------------------------------------------------------------------
+ID: APP003
+Company: infosys
+Role: full stack web development intern
+Application Date: 2026-03-18
+Stage: Shortlisted
+Location: mysore
+Job Type: Internship
+Follow-up Date: N/A
+Notes: N/A
+------------------------------------------------------------------------
+ID: APP004
+Company: google
+Role: software developer intern
+Application Date: 2025-06-14
+Stage: Shortlisted
+Location: bangalore
+Job Type: Internship
+Follow-up Date: N/A
+Notes: N/A
+------------------------------------------------------------------------
+ID: APP005
+Company: microsoft
+Role: agentic AI intern
+Application Date: 2025-04-19
+Stage: Selected
+Location: bangalore
+Job Type: Internship
+Follow-up Date: N/A
+Notes: N/A
+------------------------------------------------------------------------
